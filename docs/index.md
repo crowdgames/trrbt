@@ -14,7 +14,6 @@ Use the Select Game dropdown to explore demo games! If you edit one of the demos
 * blockdude*: A remake of Block Dude, a side-view block-moving game originally introduced in the [TI-83+ PuzzPack](https://detachedsolutions.com/puzzpack/). "blockdude" defines the meta tree that invokes each blockdude level file ("blockdude_levels/*") in sequence. Each level file contains the starting state for the level and invokes the mechanics tree ("blockdude_mechanics") that contains all of the functional code for executing Block Dude. Except for blockdude_0 (LV0), the levels are copied from the original game.
 * ca: A basic proof of concept that Turbot can be used to implement a cellular automata (of finite size), showing Turing completeness.
 * checkers: The two-player board game. Red is implemented as a copy of Black. At runtime, the characters are replaced by [Kenney sprites](https://kenney.nl) using a [sprites file](/games_yaml/sprites/checkers). At this time, sprites can only be configured using YAML files.
-* 
 
 ## Code
 Explore the code on [GitHub](https://github.com/crowdgames/trrbt).
